@@ -5,7 +5,7 @@
     <link>https://j-duan.github.io/</link>
       <atom:link href="https://j-duan.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description></description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>UoM 2025 © Jinming Duan</copyright><lastBuildDate>Sat, 01 Jun 2030 13:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>UoM 2026 © Jinming Duan</copyright><lastBuildDate>Sat, 01 Jun 2030 13:00:00 +0000</lastBuildDate>
     <image>
       <url>https://j-duan.github.io/media/icon_hufdd866d90d76849587aac6fbf27da1ac_464_512x512_fill_lanczos_center_3.png</url>
       <title></title>
@@ -30,6 +30,114 @@
 &lt;/ul&gt;
 &lt;p&gt;Further event details, including &lt;a href=&#34;https://wowchemy.com/docs/writing-markdown-latex/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;page elements&lt;/a&gt; such as image galleries, can be added to the body of this page.&lt;/p&gt;
 </description>
+    </item>
+    
+    <item>
+      <title>Nov 2026 - Manchester–Lübeck PhD project on 3D cardiac motion</title>
+      <link>https://j-duan.github.io/post/nov2026-manchester-lubeck-phd/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/nov2026-manchester-lubeck-phd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Nov 2026 - Research Associate in Multimodal Agentic AI for Cardiology</title>
+      <link>https://j-duan.github.io/post/nov2026-research-associate-cardiology/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/nov2026-research-associate-cardiology/</guid>
+      <description>&lt;p&gt;The role focuses on developing AI systems that integrate cardiovascular data, assess clinical evidence and support clinical reasoning, working closely with colleagues in the BHF Manchester Centre of Research Excellence and clinical teams at Wythenshawe Hospital.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Full-time, 12-month position&lt;/li&gt;
+&lt;li&gt;Salary: £38,448–£41,885 per annum&lt;/li&gt;
+&lt;li&gt;Application deadline: 19 November 2026 (closed)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Nov 2026 - MRC NW-DMS PhD studentship in cardiovascular AI</title>
+      <link>https://j-duan.github.io/post/nov2026-mrc-phd/</link>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/nov2026-mrc-phd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Nov 2026 - Area Chair nomination for IEEE ISBI 2027</title>
+      <link>https://j-duan.github.io/post/nov2026-isbi-area-chair/</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/nov2026-isbi-area-chair/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sep 2026 - Four papers published in MICCAI</title>
+      <link>https://j-duan.github.io/post/jun2026-miccai/</link>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/jun2026-miccai/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://papers.miccai.org/miccai-2026/0431-Paper3705.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Global-Local Structure-Aware Alignment for Automated LGE MRI Report Generation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://papers.miccai.org/miccai-2026/0451-Paper3675.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;HeartVolMesh: Cardiac Volumetric Mesh Reconstruction via Covariance-Guided Graph Deformation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://papers.miccai.org/miccai-2026/0649-Paper0347.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Memory-Guided Random-Direction Feature Disentanglement Model for Multi-phase MRI Translation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://papers.miccai.org/miccai-2026/0192-Paper1472.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Conditional Latent Diffusion Model with Fourier-based Motion Modelling for Virtual Population Synthesis&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Sep 2026 - One paper published in ECCV</title>
+      <link>https://j-duan.github.io/post/sep2026-eccv/</link>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/sep2026-eccv/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jul 2026 - One paper is accepted to MIDL</title>
+      <link>https://j-duan.github.io/post/jul2026-midl/</link>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/jul2026-midl/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jun 2026 - One paper is accepted to Nature Cardiovascular Research</title>
+      <link>https://j-duan.github.io/post/jun2026-nature-cardiovascular-research/</link>
+      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/jun2026-nature-cardiovascular-research/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jun 2026 - One paper is accepted to MedIA</title>
+      <link>https://j-duan.github.io/post/jun2026-media/</link>
+      <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/jun2026-media/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>May 2026 - One paper is accepted to IEEE TNNLS</title>
+      <link>https://j-duan.github.io/post/may2026-ieee-tnnls/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/may2026-ieee-tnnls/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Dec 2025 - One paper is accepted to MedIA</title>
+      <link>https://j-duan.github.io/post/dec2025-dfuse-net/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/dec2025-dfuse-net/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Dec 2025 - One paper is accepted to IEEE TAI</title>
+      <link>https://j-duan.github.io/post/dec2025-plasticine/</link>
+      <pubDate>Sat, 20 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/post/dec2025-plasticine/</guid>
+      <description></description>
     </item>
     
     <item>
