@@ -57,9 +57,20 @@
     }
   }
   const excluded = element => element.closest("script,style,code,pre,noscript,svg,[data-language-control],#featured,#person-address,[data-chinese-paragraph]");
+  const profile = document.querySelector("#profile .portrait-title");
+  const affiliation = profile?.querySelector("h2")?.textContent.trim() === "Jinming Duan"
+    ? profile.querySelector('h3 a[href="https://www.manchester.ac.uk/"]')?.closest("h3")
+    : null;
   function applyLanguage() {
     observer.disconnect();
     if (chinese) {
+      if (affiliation && !blockOriginals.has(affiliation)) {
+        blockOriginals.set(affiliation, affiliation.innerHTML);
+        const manchester = affiliation.querySelector("a");
+        manchester.textContent = "曼彻斯特大学";
+        affiliation.replaceChildren(manchester, "&伯明翰大学");
+        affiliation.dataset.chineseParagraph = "true";
+      }
       document.querySelectorAll("p,li").forEach(element => {
         if (excluded(element) || element.querySelector("p,li,ul,ol,div,script,style,pre,code,#person-address")) return;
         const translated = paragraphTranslations[normalize(element.textContent)];
