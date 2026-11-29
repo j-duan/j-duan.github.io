@@ -6,8 +6,27 @@
   const blockOriginals = new Map();
   const paragraphTranslations = window.siteChineseParagraphs || {};
   const attributeOriginals = new WeakMap();
+  function languageFromUrl() {
+    try {
+      const language = new URL(window.location.href).searchParams.get("lang");
+      return language === "zh" || language === "en" ? language : null;
+    } catch (_) { return null; }
+  }
+  function syncLanguageUrl() {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", chinese ? "zh" : "en");
+      window.history.replaceState(null, "", url.href);
+    } catch (_) {}
+  }
   let chinese = false;
   try { chinese = localStorage.getItem("site-language") === "zh"; } catch (_) {}
+  const requestedLanguage = languageFromUrl();
+  if (requestedLanguage) {
+    chinese = requestedLanguage === "zh";
+    try { localStorage.setItem("site-language", requestedLanguage); } catch (_) {}
+  }
+  syncLanguageUrl();
   const button = document.createElement("button");
   button.type = "button";
   button.id = "site-language-toggle";
@@ -100,6 +119,7 @@
   const observer = new MutationObserver(applyLanguage);
   button.addEventListener("click", () => {
     chinese = !chinese;
+    syncLanguageUrl();
     try { localStorage.setItem("site-language", chinese ? "zh" : "en"); } catch (_) {}
     applyLanguage();
   });
