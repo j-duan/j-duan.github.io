@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Y Zhang | </title>
+    <link>https://j-duan.github.io/authors/y-zhang/</link>
+      <atom:link href="https://j-duan.github.io/authors/y-zhang/index.xml" rel="self" type="application/rss+xml" />
+    <description>Y Zhang</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><copyright>UoM 2026 © Jinming Duan</copyright><lastBuildDate>Wed, 08 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://j-duan.github.io/media/icon_hufdd866d90d76849587aac6fbf27da1ac_464_512x512_fill_lanczos_center_3.png</url>
+      <title>Y Zhang</title>
+      <link>https://j-duan.github.io/authors/y-zhang/</link>
+    </image>
+    
+    <item>
+      <title>CardAIc-Agents: A Multimodal Framework with Hierarchical Adaptation for Cardiac Care Support</title>
+      <link>https://j-duan.github.io/publication/cardaic-agents/</link>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/publication/cardaic-agents/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

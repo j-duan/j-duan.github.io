@@ -85,10 +85,26 @@
     </item>
     
     <item>
+      <title>Foundation-Guided Representation Alignment for Multimodal Medical Image Registration</title>
+      <link>https://j-duan.github.io/publication/fgra/</link>
+      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/publication/fgra/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Sep 2026 - One paper published in ECCV</title>
       <link>https://j-duan.github.io/post/sep2026-eccv/</link>
       <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://j-duan.github.io/post/sep2026-eccv/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>CardAIc-Agents: A Multimodal Framework with Hierarchical Adaptation for Cardiac Care Support</title>
+      <link>https://j-duan.github.io/publication/cardaic-agents/</link>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/publication/cardaic-agents/</guid>
       <description></description>
     </item>
     
@@ -161,6 +177,14 @@
       <link>https://j-duan.github.io/post/jun2025-miccai/</link>
       <pubDate>Wed, 18 Jun 2025 00:00:00 +0000</pubDate>
       <guid>https://j-duan.github.io/post/jun2025-miccai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>SACB-Net: Spatial-awareness Convolutions for Medical Image Registration</title>
+      <link>https://j-duan.github.io/publication/sacb-net/</link>
+      <pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://j-duan.github.io/publication/sacb-net/</guid>
       <description></description>
     </item>
     
