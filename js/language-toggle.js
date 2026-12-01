@@ -111,6 +111,24 @@
       }
     });
     document.documentElement.lang = chinese ? "zh-CN" : "en";
+    const programmePage = "https://www.manchester.ac.uk/study/masters/courses/list/21876/msc-applied-ai-for-medical-imaging/";
+    const chineseProgrammePage = "zh/msc-medical-imaging/index.html";
+    const programmeLink = document.querySelector('#teaching a[href="' + programmePage + '"], #teaching a[href="' + chineseProgrammePage + '"]');
+    if (programmeLink) programmeLink.setAttribute("href", chinese ? chineseProgrammePage : programmePage);
+    document.querySelectorAll("iframe[data-video-en][data-video-zh]").forEach(player => {
+      const cover = player.parentElement.querySelector("[data-course-cover]");
+      const showCover = chinese && player.getAttribute("src") !== player.dataset.videoZh;
+      cover.hidden = !showCover;
+      player.hidden = showCover;
+      const source = showCover ? "about:blank" : chinese ? player.dataset.videoZh : player.dataset.videoEn;
+      if (player.getAttribute("src") !== source) player.setAttribute("src", source);
+      cover.onclick = () => {
+        player.setAttribute("src", player.dataset.videoZh);
+        player.hidden = false;
+        cover.hidden = true;
+        player.focus();
+      };
+    });
     button.textContent = chinese ? "English" : "中文";
     button.setAttribute("aria-label", chinese ? "Switch to English" : "切换为中文");
     button.setAttribute("aria-pressed", String(chinese));

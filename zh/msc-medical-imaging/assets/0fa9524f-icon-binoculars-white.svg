@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 35.02">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-linecap: square;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 1.49px;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="9.26" cy="25.58" r="8.36"/>
+  <path class="cls-1" d="M8.84,3.73c.16-1.68,1.65-2.92,3.34-2.76s2.92,1.65,2.76,3.34"/>
+  <path class="cls-1" d="M17.62,25.66V9.61c0-3.43-2.79-6.21-6.22-6.21-2.69,0-4.98,1.71-5.84,4.09L1.41,22.62"/>
+  <circle class="cls-1" cx="30.74" cy="25.58" r="8.36"/>
+  <path class="cls-1" d="M31.16,3.73c-.16-1.68-1.65-2.92-3.34-2.76s-2.92,1.65-2.76,3.34"/>
+  <path class="cls-1" d="M22.38,25.66V9.61c0-3.43,2.79-6.21,6.22-6.21,2.69,0,4.98,1.71,5.84,4.09l4.15,15.13"/>
+  <line class="cls-1" x1="17.62" y1="10.61" x2="22.38" y2="10.61"/>
+  <line class="cls-1" x1="17.62" y1="19.34" x2="22.38" y2="19.34"/>
+  <circle class="cls-1" cx="9.26" cy="25.58" r="5.16"/>
+  <circle class="cls-1" cx="30.68" cy="25.58" r="5.16"/>
+  <line class="cls-1" x1="10.27" y1="17.15" x2="11.96" y2="3.68"/>
+  <line class="cls-1" x1="28.09" y1="4.01" x2="30.02" y2="16.93"/>
+  <path class="cls-2" d="M6.44,25.79c0-1.58,1.28-2.86,2.86-2.86"/>
+  <path class="cls-2" d="M27.8,25.71c0-1.58,1.28-2.86,2.86-2.86"/>
+</svg>
