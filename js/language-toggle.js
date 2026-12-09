@@ -20,7 +20,9 @@
     } catch (_) {}
   }
   let chinese = false;
-  try { chinese = localStorage.getItem("site-language") === "zh"; } catch (_) {}
+  if (window.location.pathname && !["/", "/index.html"].includes(window.location.pathname) && !window.location.pathname.endsWith("/site/index.html")) {
+    try { chinese = localStorage.getItem("site-language") === "zh"; } catch (_) {}
+  }
   const requestedLanguage = languageFromUrl();
   if (requestedLanguage) {
     chinese = requestedLanguage === "zh";
